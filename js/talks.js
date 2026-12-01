@@ -207,7 +207,7 @@
     U().$all('[data-share]').forEach(function (b) { b.onclick = function () { exportCSV(t, true); }; });
   }
 
-  function renderTalk(t, anchor, isLatest) {
+  function renderTalkLegacy(t, anchor, isLatest) {
     destroyPad();
     document.title = t.title + ' – Monaro';
     var checklist = '<ul class="checklist">' + t.practical_checklist.map(function (c, i) {
@@ -246,6 +246,7 @@
       section('followups', 'Follow-up actions', followups) +
       section('sources', 'Sources reviewed', sources, 'sources-card') +
       signonSection(t) +
+      window.MMFeedback.section(t) +
       printRegister(t) +
       '<div class="sticky-action no-print" id="stickySign"><a class="btn big" href="#/talk/' + encodeURIComponent(t.id) + '/signon">Sign on</a></div>' +
       '</article>';
@@ -254,6 +255,7 @@
     wireFollowups(t);
     wireSignon(t);
     refreshSignons(t);
+    window.MMFeedback.wire(t);
     var target = document.getElementById('signon');
     var bar = document.getElementById('stickySign');
     if (target && bar && 'IntersectionObserver' in window) {
@@ -262,6 +264,69 @@
     }
     if (anchor === 'signon') setTimeout(function () { target && target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
     else window.scrollTo(0, 0);
+  }
+
+
+  /* ---- schema_version 2: the fast format. Under two minutes on a phone. ---- */
+  function bodyWordCount(t) {
+    var parts = [t.title, t.hook && t.hook.text, t.rule].concat(t.must_dos || [], [t.dont_be], t.questions || [], [t.supervisor_check]);
+    return parts.join(' ').split(/\s+/).filter(Boolean).length;
+  }
+  function renderTalkV2(t, anchor, isLatest) {
+    destroyPad();
+    document.title = t.title + ' – Monaro';
+    var mins = Math.max(1, Math.round(bodyWordCount(t) / 180));
+    var followups = (t.follow_up_actions && t.follow_up_actions.length) ? '<p class="hint">Supervisors: tick when done. Saved on this phone.</p><ul class="followups">' +
+      t.follow_up_actions.map(function (a, i) {
+        var meta = [a.owner ? 'Owner: ' + U().esc(a.owner) : '', a.due ? 'Due: ' + U().esc(a.due) : ''].filter(Boolean).join(' · ');
+        return '<li data-fu="' + i + '"><label><input type="checkbox" data-fu-box="' + i + '"><span class="fu-text">' + U().esc(a.action) +
+          (meta ? '<small class="fu-meta">' + meta + '</small>' : '') + '<small class="fu-done" hidden></small></span></label></li>';
+      }).join('') + '</ul>' : '';
+    var sources = '<details class="sources"><summary>Sources (' + t.sources_reviewed.length + ')</summary><ol>' +
+      t.sources_reviewed.map(function (s) {
+        return '<li><strong>' + U().esc(s.name) + '</strong>' + (s.type === 'industry' ? ' <span class="tag">industry context</span>' : '') +
+          ' — <a href="' + U().esc(s.url) + '" target="_blank" rel="noopener">' + U().esc(s.title) + '</a> <span class="muted">(' + U().esc(U().fmtSourceDate(s.date)) + ')</span>' +
+          '<span class="print-url">' + U().esc(s.url) + '</span>' + (s.note ? '<br><small>' + U().esc(s.note) + '</small>' : '') + '</li>';
+      }).join('') + '</ol></details>';
+    U().$('#main').innerHTML =
+      '<article class="talk talk-fast">' +
+      '<header class="card hero">' +
+        (isLatest ? '<p class="eyebrow">This week’s toolbox talk</p>' : '<p class="eyebrow archive-flag">From the archive</p>') +
+        '<h1>' + U().esc(t.title) + '</h1>' +
+        '<p class="when">' + U().esc(t.week_label) + ' · about ' + mins + ' min</p>' +
+        '<div class="hero-actions no-print"><a class="btn" href="#/talk/' + encodeURIComponent(t.id) + '/signon">Sign on</a>' +
+        '<button class="btn ghost" type="button" id="printBtn">Print / save PDF</button></div>' +
+      '</header>' +
+      '<section class="card hook" id="hook"><p class="label">The hook</p><p class="big">' + U().esc(t.hook.text) + '</p>' +
+        '<p class="cite"><a href="' + U().esc(t.hook.url) + '" target="_blank" rel="noopener">' + U().esc(t.hook.source) + '</a></p></section>' +
+      '<section class="card rule" id="rule"><p class="label">The rule</p><p class="big">' + U().esc(t.rule) + '</p></section>' +
+      '<section class="card dos" id="dos"><p class="label">Do these 3</p><ol class="musts">' + t.must_dos.map(function (m) { return '<li>' + U().esc(m) + '</li>'; }).join('') + '</ol></section>' +
+      '<section class="card dont" id="dont"><p class="label">Don’t be this driver</p><p class="big">' + U().esc(t.dont_be) + '</p></section>' +
+      '<section class="card" id="questions"><p class="label">Talk about it</p><ul class="quick-q">' + t.questions.map(function (q) { return '<li>' + U().esc(q) + '</li>'; }).join('') + '</ul></section>' +
+      '<section class="card" id="supervisors"><p class="label">Supervisor check</p><p class="big">' + U().esc(t.supervisor_check) + '</p>' + followups + '</section>' +
+      signonSection(t) +
+      window.MMFeedback.section(t) +
+      '<section class="card sources-card" id="sources">' + sources + '</section>' +
+      printRegister(t) +
+      '<div class="sticky-action no-print" id="stickySign"><a class="btn big" href="#/talk/' + encodeURIComponent(t.id) + '/signon">Sign on</a></div>' +
+      '</article>';
+    U().$('#printBtn').onclick = function () { window.print(); };
+    wireFollowups(t);
+    wireSignon(t);
+    refreshSignons(t);
+    window.MMFeedback.wire(t);
+    var target = document.getElementById('signon');
+    var bar = document.getElementById('stickySign');
+    if (target && bar && 'IntersectionObserver' in window) {
+      io = new IntersectionObserver(function (entries) { bar.hidden = entries[0].isIntersecting; }, { rootMargin: '0px 0px -80px 0px' });
+      io.observe(target);
+    }
+    if (anchor === 'signon') setTimeout(function () { target && target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+    else window.scrollTo(0, 0);
+  }
+
+  function renderTalk(t, anchor, isLatest) {
+    return (t.schema_version === 2 ? renderTalkV2 : renderTalkLegacy)(t, anchor, isLatest);
   }
 
   function renderArchive(index) {
@@ -335,6 +400,9 @@
   }
 
   function searchBits(t) {
+    if (t.schema_version === 2) {
+      return [t.title, t.week_label, t.topic, t.hook.text, t.rule, t.dont_be, t.supervisor_check].concat(t.must_dos, t.questions).filter(Boolean).join(' \n ');
+    }
     var bits = [t.title, t.week_label, t.summary, t.key_risk, t.prepared_by].concat(t.drivers_need_to_know || [], t.supervisors_must_check || [], t.discussion_questions || [], t.practical_checklist || []);
     U().asList(t.required_records).forEach(function (r) { bits.push(r); });
     (t.follow_up_actions || []).forEach(function (a) { bits.push(typeof a === 'string' ? a : a.action); });

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:09:23.336Z",
+  "generated_at": "2026-12-01T22:53:11.433Z",
   "latest": "2026-11-30",
   "count": 9,
   "talks": [
     {
       "id": "2026-11-30",
-      "title": "Hot days, Christmas rush: heat-related illness, hydration and holiday pressure on the docks and the road",
+      "title": "Hot summer ahead: drink before you're thirsty",
       "date": "2026-11-30",
       "week_label": "Week of Monday 30 November 2026",
       "file": "2026-11-30.json"

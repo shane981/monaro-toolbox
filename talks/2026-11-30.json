@@ -1,122 +1,48 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "2026-11-30",
-  "title": "Hot days, Christmas rush: heat-related illness, hydration and holiday pressure on the docks and the road",
+  "title": "Hot summer ahead: drink before you're thirsty",
   "date": "2026-11-30",
   "week_label": "Week of Monday 30 November 2026",
-  "prepared_by": "Monaro Milk safety (weekly toolbox talk)",
-  "summary": "Summer has started and the pre-Christmas rush is on. This week covers two risks that peak together: heat-related illness when we are loading and unloading crates and pallets at the dock, in the yard and at customer sites, and the extra pressure, traffic and roadside enforcement of the Christmas period. On 25 November 2026 the NHVR and police launched Operation Respite, a national roadside operation targeting heavy vehicle fatigue over the Christmas period. Each point is labelled LAW, GUIDANCE (regulator advice) or GOOD PRACTICE. Site details such as our heat plan, water supply on trucks and Christmas rosters are being confirmed by Mick or the GM and are listed under Follow-up actions, not stated here as fact.",
-  "key_risk": "Heat-related illness, made worse by the Christmas rush. Handling crates and pallets at a hot dock, in the yard or at a customer site, on top of early starts and bigger pre-Christmas volumes, can lead to dehydration, cramps, fainting, heat exhaustion and, at worst, heat stroke, which can kill. SafeWork NSW warns that once a person is past the dehydration stage, confusion, poor judgement and fatigue affect their ability to judge their own condition. A driver who is dizzy, confused or drowsy from the heat may be unfit to drive under the Heavy Vehicle National Law. Rushing to meet Christmas deadlines, heavier holiday traffic and summer bushfire or storm road closures all add to the risk of a crash, an injury on the dock, or someone pushing on when they should stop.",
-  "drivers_need_to_know": [
-    "Why heat matters even for a fridge truck. The milk stays cold, but we do not. Loading and unloading at the dock, walking pallets across the yard, handling crates at customer sites and climbing in and out of the cab in the sun is physical work. Safe Work Australia says physical exertion, particularly over long periods, increases the risk of heat-related illness even in moderate conditions. Heat stress is still possible early in the morning (GUIDANCE).",
-    "Know the warning signs (GUIDANCE, SafeWork NSW): feeling hot, weak and fatigued; clammy skin; headache; loss of concentration, poor judgement or irritability; confusion; clumsiness or slower reactions; intense thirst; nausea or vomiting; cramps; fast breathing or a fast, weak pulse; dizziness or fainting, especially when standing up. SafeWork NSW notes these early signs are often blamed on something else. Watch your workmates too.",
-    "If you or a workmate has warning signs (GUIDANCE, SafeWork NSW): stop work, move to a cool place with moving air (an air-conditioned cab or room counts), loosen tight clothing and remove unnecessary layers if safe, and drink frequent small amounts of cool (not cold) water. Get medical advice if things do not improve. If someone is confused, collapses, stops sweating or has a seizure, treat it as heat stroke: call 000 straight away and start cooling them while you wait (Safe Work Australia first aid guidance). Then tell your supervisor.",
-    "Drink before you are thirsty (GUIDANCE, SafeWork NSW). Start the shift well hydrated. On hot days drink at least a small cup (200 ml) of cool water every 15 to 20 minutes. Thirst is satisfied before fluid loss is replaced, so do not wait. Do not swap water for energy drinks, soft drinks or coffee, which can dehydrate you faster. Eat regular meals and snacks to replace salt lost in sweat. Dark or reduced urine is a sign of dehydration.",
-    "Heat can make you unfit to drive (LAW, Heavy Vehicle National Law, from 1 August 2026). You must not drive a heavy vehicle over 4.5 tonnes while impaired by fatigue or unfit to drive, even if you are within your work and rest hours. The NHVR lists signs such as dizziness or light-headedness, difficulty concentrating, slower reactions and drowsiness. Many of these are also signs of heat-related illness. If you notice them, stop at the first safe opportunity, tell us and do not continue until you are fit. The law empowers you to stop, and we are not allowed to require you to keep driving if you are unfit (see the 6 October talk).",
-    "Operation Respite is on now (NHVR, 25 November 2026). NHVR Safety and Compliance Officers and police are running roadside checks at high-risk locations through the Christmas rush. NHVR officers are checking work diaries and work and rest compliance. Police are targeting speeding and drink and drug driving. If you are required to carry a work diary, make sure it is filled in correctly and is with you. The NHVR recorded 5,835 fatigue offences nationally in FY26, up from 5,039 in FY25, and said 40 people died in crashes involving a heavy vehicle across Australia in November and December last year.",
-    "Nobody should drive under deadline pressure (NHVR). The NHVR says drivers should never feel pressured to put safety at risk to meet a deadline, and parties in the Chain of Responsibility must not cause or encourage anyone to drive while fatigued or unfit. If a run cannot be done safely in the time given, say so before you leave, not halfway there. If you ever feel pressured, raise it with your supervisor or the GM. You can also call the NHVR Heavy Vehicle Confidential Reporting Line on 1800 931 785 anonymously.",
-    "Holiday traffic. The NHVR is reminding motorists that heavy vehicles need more room to stop, turn, merge and change lanes, and asking them not to cut in front of trucks. Expect more cars, caravans and visitors who do not know the roads, especially heading to the coast and the mountains. GOOD PRACTICE: leave a bigger gap, expect sudden moves, and do not let a delay push your speed up.",
-    "Fires, storms and closures (GUIDANCE, SafeWork NSW SeasonalSAFE). Summer brings extreme heat, storms, bushfire and smoke. SafeWork NSW lists Live Traffic NSW, NSW RFS Hazards Near Me and the Bureau of Meteorology among the sources to monitor. GOOD PRACTICE: check Live Traffic and Hazards Near Me before you leave and during the day. Never drive into fire, smoke or floodwater to finish a delivery. Pull over somewhere safe and call the depot.",
-    "Dress and gear (GUIDANCE). SafeWork NSW says uniforms should be layered and breathable so workers can adapt. That suits our work: cold in the fridge body, hot on the dock. Wear a hat, sunglasses and sunscreen when working outside (Safe Work Australia). Use the pallet jacks, trolleys and other mechanical aids provided rather than carrying crates by hand, which also cuts the heat load (SafeWork NSW). Watch for hot surfaces: Safe Work Australia lists burns from hot surfaces and slips from sweaty hands among the effects of working in heat.",
-    "Carry water and keep it cool (GOOD PRACTICE). Take enough drinking water for the whole run, kept out of the sun. Do not drink from or chill your water among the customer milk you are carrying. Customer product is not for drivers. What water and cooling we supply on each truck is being confirmed (see Follow-up actions).",
-    "Check the fridge unit before you load (GOOD PRACTICE). Hot days put more load on refrigeration units. Before loading, check the unit is running and holding the set temperature, door seals and curtains are in good order, and doors are kept shut as much as possible at each drop. If a unit faults or will not hold temperature, report it straight away rather than pushing on. It is also a reason to stop and call in, not to rush the rest of the run."
+  "topic": "summer-heat",
+  "hook": {
+    "text": "The Bureau of Meteorology expects above-average heat through January. Heat is Australia's most common extreme-weather cause of hospitalisation and death: about 710 hospitalisations a year, and 1.6 times that in El Niño years.",
+    "source": "Australian Institute of Health and Safety, 10 Nov 2026",
+    "url": "https://aihs.org.au/Web/Advocacy-Media/All-News/2026/11-November/Media%20release%20Australian%20workplaces%20urged%20to%20prepare%20for%20bushfire%20and%20extreme%20weather%20risks%20this%20su.aspx",
+    "date": "2026-11-10"
+  },
+  "rule": "Past dehydration you can't judge how bad you are. If you're dizzy, drowsy or confused, you're unfit to drive. The law says stop (HVNL, vehicles over 4.5 t).",
+  "must_dos": [
+    "Drink 200 ml of cool water every 15 to 20 minutes. Don't wait for thirst.",
+    "Water only. Energy drinks and coffee dehydrate you faster.",
+    "Dizzy, drowsy or confused? Stop at the first safe spot and ring the depot."
   ],
-  "supervisors_must_check": [
-    "There is a workplace heat plan for the depot, the dock and the trucks, made in consultation with workers (GUIDANCE: SafeWork NSW recommends a workplace heat management plan; LAW: WHS Act duty to consult). It should say who monitors the forecast and heat, what controls apply on hot days and who puts them in place. Whether a written plan exists is being confirmed (Follow-up 1).",
-    "LAW: the WHS Regulation requires PCBUs to ensure, so far as is reasonably practicable, that workers working in extremes of heat can do their work without risk to health and safety. There is no set temperature at which work stops (SafeWork NSW). The risk depends on air temperature, humidity, air movement, radiant heat, the worker and the task. Since 1 July 2026, section 26A of the NSW WHS Act makes approved codes of practice the minimum standard: PCBUs must follow the code or manage the risk in an equivalent or better way (SafeWork NSW). That includes the code on Managing the work environment and facilities, which covers heat and drinking water.",
-    "Clean drinking water is free, easy to get to, close to the dock and other strenuous work, and available at all times, not just at breaks (LAW/GUIDANCE: WHS Regulation facilities duty; NSW approved code says drinking water should be at or below 24 degrees). For mobile workers, the code says to provide alternatives such as bottled water or containers. Drivers leave with enough water for the run.",
-    "Cool or shaded break areas are available and used. Heavy loading or yard work is scheduled for cooler parts of the day where practicable, and extra breaks are allowed on hot days (GUIDANCE: Safe Work Australia; SafeWork NSW). New starters, casuals filling in for Christmas and anyone back from leave are eased in and watched more closely (GUIDANCE: acclimatisation; Safe Work Australia lists people returning to work after an absence and workers 25 or under or 55 or over among those at higher risk).",
-    "Cab air-conditioning, ventilation and refrigeration units are working. Defects are reported and fixed, not left until after Christmas (GOOD PRACTICE). The Safe Work Australia guide lists air-conditioning and air flow as engineering controls for heat.",
-    "Christmas schedules and rosters give drivers enough time to do the run safely, including breaks, extra traffic, customer delays and hot-weather slowdowns. No one is pushed to skip breaks, speed or keep driving when they say they are unfit (LAW: HVNL primary duty and unfit to drive duty; NHVR). Work diaries are correctly completed where required (Operation Respite checks).",
-    "Drivers working alone can call for help, someone knows their run, and there is a plan if a driver becomes unwell, a truck breaks down in the heat, or a road closes because of fire or storm (GUIDANCE: SafeWork NSW code on remote or isolated work; SeasonalSAFE says emergency plans should cover mobile workers and reduced holiday staffing).",
-    "First aid kits are stocked and the people on shift know heat-illness first aid, including calling 000 for suspected heat stroke (GUIDANCE: Safe Work Australia first aid fact sheet).",
-    "Everyone who attends has signed on to this talk in the Monaro Milk TB Talk app."
+  "dont_be": "The driver who pushes on, dizzy and sweating, to finish one more drop before Christmas.",
+  "questions": [
+    "Where does your run get hottest, and where is your water?"
   ],
-  "discussion_questions": [
-    "Where on our dock, in the yard or at a customer site gets hottest, and what time of day is worst for loading and unloading?",
-    "What signs of heat-related illness would you notice in yourself or a workmate, and what would you do in the first five minutes?",
-    "Where do you get drinking water on your run, how do you keep it cool, and has anyone ever run out?",
-    "In the Christmas rush, what would make you feel you had to rush or skip a break, and what should you do when a run cannot be done safely in the time given?",
-    "If a bushfire, storm or road closure cuts your route, or your fridge unit fails mid-run on a hot day, who do you call and what do you do with the load?"
-  ],
-  "practical_checklist": [
-    "Started the shift well hydrated and fit to drive. Checked the forecast and any heat or fire warnings",
-    "Enough cool drinking water on board for the whole run, kept out of the sun and away from customer product",
-    "Drinking small amounts often on hot days (about 200 ml every 15 to 20 minutes), not waiting for thirst. Water, not energy drinks",
-    "Hat, sunglasses and sunscreen for outside work. Layers for the fridge body. Breathable clothing",
-    "Used pallet jacks, trolleys and other aids instead of hand-carrying crates. Paced the work and took breaks in the shade or a cool cab",
-    "Cab air-conditioning and ventilation working. Any defect reported",
-    "Fridge unit running and holding set temperature before loading. Door seals and curtains in good order. Doors kept shut between drops",
-    "Checked Live Traffic NSW and NSW RFS Hazards Near Me before leaving and during the run",
-    "Work diary filled in and carried where required",
-    "Left bigger gaps in holiday traffic. Did not let delays push speed up",
-    "Stopped at the first safe opportunity if dizzy, drowsy, confused or unwell, and told the depot",
-    "Reported any heat illness, near miss, fridge unit fault or schedule pressure the same day"
-  ],
-  "required_records": [
-    "Toolbox talk sign-on for this talk in the Monaro Milk TB Talk app (CSV export or printed register).",
-    "The workplace heat management plan (or SeasonalSAFE plan), showing consultation with workers, who monitors the weather and heat, the agreed hot-day controls and who puts them in place. Link it to the emergency plan.",
-    "Incident and first aid records for any heat-related illness, including what happened, first aid given and any medical treatment, and the follow-up.",
-    "Unfit-to-drive reports and what was done in response (driver stood down or run reassigned). Keep health information confidential.",
-    "Work diaries and records of work and rest hours where required, plus Christmas schedules and rosters showing realistic run times and breaks.",
-    "Vehicle defect reports and repair records for cab air-conditioning, ventilation and refrigeration units.",
-    "Hazard reports for schedule pressure, road closures, fire or storm diversions, and the actions taken."
-  ],
+  "supervisor_check": "Cool water on every truck, cab air-con and fridge units working, and no run timed so tight a driver skips a break.",
   "follow_up_actions": [
     {
-      "action": "Confirm whether Monaro Milk has a written heat management plan or SeasonalSAFE plan covering the depot, dock and drivers. If not, draft one with workers using SafeWork NSW's SeasonalSAFE template and the Managing the work environment and facilities code: who checks the forecast, hot-day controls, break areas, water and how it links to the emergency plan.",
+      "action": "Confirm if a written heat plan exists and how water is supplied on each truck.",
       "owner": "Mick Johnson / General Manager",
       "due": "Friday 11 December 2026"
     },
     {
-      "action": "Confirm how drinking water is supplied at the depot and on each truck (bottles, refill points, cooler or esky), that it is free and kept cool, and fix any gaps before the next hot spell.",
-      "owner": "Mick Johnson / General Manager",
-      "due": "Friday 4 December 2026"
-    },
-    {
-      "action": "Check cab air-conditioning and ventilation on every truck and prime mover, and the refrigeration unit on every rigid and trailer. Book repairs for anything not working.",
+      "action": "Check cab air-con and fridge units on every truck. Book repairs.",
       "owner": "Supervisor / Workshop",
       "due": "Friday 4 December 2026"
-    },
-    {
-      "action": "Review December and January schedules and rosters for realistic run times with holiday traffic, breaks and hot-weather slowdowns. Make sure work diaries are correctly completed where required, ahead of Operation Respite checks.",
-      "owner": "Mick Johnson / General Manager",
-      "due": "Friday 4 December 2026"
-    },
-    {
-      "action": "Confirm the lone-driver and breakdown plan for summer: how drivers call for help, who knows their run, what to do if a driver becomes unwell, a fridge unit fails or a road is closed by fire or storm, and who covers over Christmas and New Year when staff are on leave.",
-      "owner": "Mick Johnson / General Manager",
-      "due": "Friday 11 December 2026"
-    },
-    {
-      "action": "Check first aid kits are stocked and that the people on each shift know heat-illness first aid, including calling 000 for suspected heat stroke.",
-      "owner": "Supervisor",
-      "due": "Friday 4 December 2026"
-    },
-    {
-      "action": "Follow up any heat, water, air-conditioning, fridge unit, schedule-pressure or road-closure issue raised at this talk.",
-      "owner": "Supervisor",
-      "due": "Within 7 days"
     }
   ],
   "sources_reviewed": [
     {
-      "name": "NHVR",
-      "type": "regulator",
-      "title": "NHVR puts safety at the top of the Christmas list with the launch of major operation",
-      "url": "https://www.nhvr.gov.au/news/2026/11/25/nhvr-puts-safety-at-the-top-of-the-christmas-list-with-the-launch-of-major-operation",
-      "date": "2026-11-25",
-      "accessed": "2026-11-30",
-      "note": "Operation Respite: NHVR SCOs and police at high-risk roadside locations; work diary and work and rest checks; police targeting speeding, drink and drug driving. 5,835 fatigue offences FY26 vs 5,039 FY25; 40 deaths in heavy vehicle crashes Nov to Dec last year; 111 million parcels; motorists reminded trucks need more room; HVCRL 1800 931 785."
-    },
-    {
-      "name": "NHVR",
-      "type": "regulator",
-      "title": "Unfit to Drive",
-      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/human-factors/unfit-to-drive",
-      "date": "undated",
-      "accessed": "2026-11-30",
-      "note": "Duty not to drive a heavy vehicle over 4.5 t while impaired by fatigue or unfit (HVNL amendments from 1 Aug 2026). Signs incl. dizziness, difficulty concentrating, slower reactions, drowsiness. Stop at first safe opportunity; employer must not require an unfit driver to commence or continue; CoR duty."
+      "name": "Australian Institute of Health and Safety",
+      "type": "other",
+      "title": "Media release: Australian workplaces urged to prepare for bushfire and extreme weather risks this summer",
+      "url": "https://aihs.org.au/Web/Advocacy-Media/All-News/2026/11-November/Media%20release%20Australian%20workplaces%20urged%20to%20prepare%20for%20bushfire%20and%20extreme%20weather%20risks%20this%20su.aspx",
+      "date": "2026-11-10",
+      "accessed": "2026-12-02",
+      "note": "Hook. Peak professional body, not a regulator. Bureau forecast and 710 hospitalisations a year (2021-22), 1.6 times higher in El Niño years, as stated by AIHS."
     },
     {
       "name": "SafeWork NSW",
@@ -124,71 +50,17 @@
       "title": "Heat-related illness",
       "url": "https://www.safework.nsw.gov.au/hazards-a-z/working-in-extreme-heat/content-page-blocks/heat-related-illness",
       "date": "undated",
-      "accessed": "2026-11-30",
-      "note": "Warning signs; immediate actions; dehydration signs; 200 ml cool water every 15 to 20 minutes; do not replace water with energy drinks, soft drinks or coffee; self-assessment is impaired past the dehydration stage; at-risk groups; WHS Reg extremes of heat duty with no set stop temperature; free drinking water at all times."
+      "accessed": "2026-12-02",
+      "note": "Past the dehydration stage, self-assessment is affected. At least a small cup (200 ml) of cool water every 15-20 minutes. Don't replace water with energy drinks, soft drinks or coffee. PCBUs must provide free drinking water near each work area."
     },
     {
-      "name": "SafeWork NSW",
+      "name": "NHVR",
       "type": "regulator",
-      "title": "Managing extreme heat at your workplace",
-      "url": "https://www.safework.nsw.gov.au/hazards-a-z/working-in-extreme-heat/content-page-blocks/managing-extreme-heat-at-your-workplace",
+      "title": "Unfit to Drive",
+      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/human-factors/unfit-to-drive",
       "date": "undated",
-      "accessed": "2026-11-30",
-      "note": "Risk management steps with worker and HSR consultation; workplace heat management plan; administrative controls incl. acclimatisation, layered breathable uniforms, cool drinking water, crushed ice, frequent breaks."
-    },
-    {
-      "name": "SafeWork NSW",
-      "type": "regulator",
-      "title": "SeasonalSAFE",
-      "url": "https://www.safework.nsw.gov.au/safety-starts-here/seasonal-safe",
-      "date": "undated",
-      "accessed": "2026-11-30",
-      "note": "Four-step summer plan for extreme heat, storms, UV, bushfire and smoke; emergency plan to cover mobile workers and reduced holiday workforce; sources to monitor incl. BoM, Live Traffic and NSW RFS Hazards Near Me."
-    },
-    {
-      "name": "SafeWork NSW",
-      "type": "regulator",
-      "title": "Code of Practice: Managing the work environment and facilities (NSW approved code)",
-      "url": "https://www.safework.nsw.gov.au/__data/assets/pdf_file/0016/50074/Managing-the-work-environment-and-facilities.pdf",
-      "date": "2019-08",
-      "accessed": "2026-11-30",
-      "note": "Section 2.8 heat and cold (controls for hot environments, training to recognise symptoms); section 3.2 drinking water (free, at all times, near strenuous work, at or below 24 degrees, alternatives for mobile workers); remote or isolated work risk factors."
-    },
-    {
-      "name": "SafeWork NSW",
-      "type": "regulator",
-      "title": "Codes of practice",
-      "url": "https://www.safework.nsw.gov.au/resource-library/codes-of-practice",
-      "date": "undated",
-      "accessed": "2026-11-30",
-      "note": "Section 26A of the NSW WHS Act 2011 commenced 1 July 2026: codes become minimum performance standards; comply with the code or manage the risk in an equivalent or higher way."
-    },
-    {
-      "name": "Safe Work Australia",
-      "type": "government",
-      "title": "Managing the risks of working in heat (guidance material)",
-      "url": "https://www.safeworkaustralia.gov.au/sites/default/files/2021-10/Guide%20for%20managing%20the%20risks%20of%20working%20in%20heat.pdf",
-      "date": "2021-10",
-      "accessed": "2026-11-30",
-      "note": "Effects of heat (incl. burns from hot surfaces, slips, reduced concentration); duties; risk factors incl. exertion, returning workers, age 25 or under or 55 or over; heatwaves; hierarchy of controls; heat stress possible early in the morning; hydration; first aid fact sheet incl. call 000 for heat stroke."
-    },
-    {
-      "name": "Safe Work Australia",
-      "type": "government",
-      "title": "Working in heat",
-      "url": "https://www.safeworkaustralia.gov.au/safety-topic/hazards/working-heat",
-      "date": "undated",
-      "accessed": "2026-11-30",
-      "note": "Overview page linking the heat guide and fact sheets; PCBU duty to manage the risks of working in heat."
-    },
-    {
-      "name": "Fully Loaded",
-      "type": "industry",
-      "title": "No respite for fatigue breaches in NHVR Christmas blitz",
-      "url": "https://www.fullyloaded.com.au/nhvr-operation-respite-christmas-fatigue/",
-      "date": "2026-11-26",
-      "accessed": "2026-11-30",
-      "note": "Industry context only: report on Operation Respite consistent with the NHVR release."
+      "accessed": "2026-12-02",
+      "note": "Duty not to drive a heavy vehicle over 4.5 t while impaired by fatigue or unfit (HVNL amendments from 1 Aug 2026). Signs include dizziness, drowsiness, difficulty concentrating. Stop at the first safe opportunity and tell your employer."
     }
   ]
 }

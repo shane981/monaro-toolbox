@@ -81,7 +81,7 @@
           : '<a class="hero-link" href="#/talk/' + encodeURIComponent(t.id) + '"><article class="card hero home-hero">' +
               '<p class="eyebrow">This week</p><h1>' + U.esc(t.title) + '</h1>' +
               '<p class="when">' + U.esc(t.week_label) + '</p>' +
-              '<p class="risk-text">' + U.esc(t.key_risk) + '</p></article></a>' +
+              '<p class="risk-text">' + U.esc(t.schema_version === 2 ? t.rule : t.key_risk) + '</p></article></a>' +
               '<div class="home-actions"><a class="btn big" href="#/talk/' + encodeURIComponent(t.id) + '">Read the talk</a>' +
               '<a class="btn big ghost" href="#/talk/' + encodeURIComponent(t.id) + '/signon">' + (snap.signedThisWeek ? 'You’re signed on' : 'Sign on') + '</a></div>';
         var weekPct = snap.signedThisWeek ? 1 : 0;

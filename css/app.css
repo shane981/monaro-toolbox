@@ -324,3 +324,23 @@ table.fig th { background: #e7f5ec; }
 .foot .copy { margin: 6px 0 0; font-size: .8rem; }
 .copy-print { display: none; }
 @media print { .copy-print { display: block !important; margin-top: 16px; font-size: 9pt; color: #555; text-align: center; } }
+
+/* ---- fast-format talk (schema_version 2) ---- */
+.talk-fast .label { margin: 0 0 .3rem; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; font-weight: 800; color: var(--accent-ink); }
+.talk-fast .big { margin: 0; font-size: 1.18rem; line-height: 1.35; font-weight: 700; }
+.talk-fast .hook { border-left: 8px solid var(--accent); background: #FFF6EA; }
+.talk-fast .rule { border-left: 8px solid var(--green-dark); }
+.talk-fast .dos { border-left: 8px solid var(--do); }
+.musts { margin: 0; padding-left: 1.4rem; font-size: 1.15rem; font-weight: 800; line-height: 1.35; }
+.musts li { margin: 0 0 .7rem; }
+.talk-fast .dont { border-left: 8px solid var(--dont); background: #FDF0EF; }
+.talk-fast .dont .label { color: var(--dont); }
+.quick-q { margin: 0; padding-left: 1.2rem; font-weight: 700; font-size: 1.08rem; }
+.talk-fast .sources-card { background: transparent; border-style: dashed; }
+/* feedback */
+.feedback textarea { width: 100%; box-sizing: border-box; min-height: 84px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; font: inherit; }
+.feedback .field { display: block; margin: 0 0 12px; border: 0; padding: 0; }
+.feedback .field > span, .feedback legend { display: block; font-weight: 800; margin-bottom: 6px; }
+.feedback input[name="name"] { width: 100%; box-sizing: border-box; min-height: var(--tap); padding: 8px 12px; border: 2px solid var(--line); border-radius: 12px; font: inherit; }
+.feedback .pill span { min-height: 48px; padding: 6px 16px; }
+.feedback .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
