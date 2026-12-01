@@ -45,6 +45,12 @@
     var file = entry ? entry.file : id + '.json';
     return U.getJSON('talks/' + encodeURIComponent(file)).then(function (t) { state.talks[id] = t; return t; });
   }
+  function loadPreview(id) {
+    var key = 'preview:' + id;
+    if (state.talks[key]) return Promise.resolve(state.talks[key]);
+    if (!/^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$/.test(id)) return Promise.reject(new Error('bad preview id'));
+    return U.getJSON('preview/' + encodeURIComponent(id) + '.json').then(function (t) { state.talks[key] = t; return t; });
+  }
   function loadCor() {
     if (state.cor) return Promise.resolve(state.cor);
     return U.getJSON('content/cor.json').then(function (c) { state.cor = c; return c; });
@@ -266,7 +272,7 @@
     var h = parseHash();
     var p = h.parts;
     var tab = 'home';
-    if (p[0] === 'talks' || p[0] === 'archive' || p[0] === 'talk' || p[0] === 'supervisor') tab = 'talks';
+    if (p[0] === 'talks' || p[0] === 'archive' || p[0] === 'talk' || p[0] === 'preview' || p[0] === 'supervisor') tab = 'talks';
     else if (p[0] === 'rules') tab = 'rules';
     else if (p[0] === 'speak') tab = 'speak';
     else if (p[0] === 'systems') tab = 'systems';
@@ -277,7 +283,11 @@
     var job;
     if (!p.length) job = renderHome();
     else if (p[0] === 'talks' || p[0] === 'archive') job = loadIndex().then(function (idx) { return window.MMTalks.renderArchive(idx); });
-    else if (p[0] === 'talk' && p[1]) {
+    else if (p[0] === 'preview' && p[1]) {
+      job = loadPreview(decodeURIComponent(p[1])).then(function (t) {
+        window.MMTalks.renderTalk(t, p[2], false, true);
+      });
+    } else if (p[0] === 'talk' && p[1]) {
       job = loadIndex().then(function () { return loadTalk(decodeURIComponent(p[1])); }).then(function (t) {
         window.MMTalks.renderTalk(t, p[2], state.index && state.index.latest === t.id);
       });
@@ -304,7 +314,7 @@
     else if (p[0] === 'search') { renderSearch(h.q.get('q') || ''); job = Promise.resolve(); }
     else { location.hash = '#/'; return; }
 
-    Promise.resolve(job).catch(function (err) { showError(err, p[0] === 'talk' ? 'the talk' : 'the page'); });
+    Promise.resolve(job).catch(function (err) { showError(err, (p[0] === 'talk' || p[0] === 'preview') ? 'the talk' : 'the page'); });
   }
 
   function netStatus() {

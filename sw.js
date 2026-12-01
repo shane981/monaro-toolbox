@@ -3,7 +3,7 @@
    Cache name stays on the mm-toolbox-v series so scripts/publish.sh can bump it.
    v20 is a new shell cache so phones drop mm-toolbox-v19.
    Talk JSON stays in mm-toolbox-data so weeks already saved on a phone are not thrown away. */
-const CACHE_VERSION = 'mm-toolbox-v28';
+const CACHE_VERSION = 'mm-toolbox-v29';
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = 'mm-toolbox-data';
 const SHELL = [
@@ -90,7 +90,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   const scope = new URL(self.registration.scope);
   const path = url.pathname.slice(scope.pathname.length);
-  if (path.startsWith('talks/') || path === 'version.json') {
+  if (path.startsWith('talks/') || path.startsWith('preview/') || path === 'version.json') {
     event.respondWith(networkFirst(req));
     return;
   }

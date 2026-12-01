@@ -207,7 +207,7 @@
     U().$all('[data-share]').forEach(function (b) { b.onclick = function () { exportCSV(t, true); }; });
   }
 
-  function renderTalkLegacy(t, anchor, isLatest) {
+  function renderTalkLegacy(t, anchor, isLatest, preview) {
     destroyPad();
     document.title = t.title + ' – Monaro';
     var checklist = '<ul class="checklist">' + t.practical_checklist.map(function (c, i) {
@@ -230,7 +230,7 @@
     U().$('#main').innerHTML =
       '<article class="talk">' +
       '<header class="card hero">' +
-        (isLatest ? '<p class="eyebrow">This week’s toolbox talk</p>' : '<p class="eyebrow archive-flag">From the archive</p>') +
+        (preview ? '<p class="eyebrow">Preview — not on the drivers’ list yet</p>' : isLatest ? '<p class="eyebrow">This week’s toolbox talk</p>' : '<p class="eyebrow archive-flag">From the archive</p>') +
         '<h1>' + U().esc(t.title) + '</h1>' +
         '<p class="when">' + U().esc(t.week_label) + (t.week_label.indexOf(U().fmtTalkDate(t.date).replace(/^\w+ /, '')) >= 0 ? '' : ' · ' + U().esc(U().fmtTalkDate(t.date))) + '</p>' +
         (t.summary ? '<p class="summary">' + U().esc(t.summary) + '</p>' : '') +
@@ -272,7 +272,7 @@
     var parts = [t.title, t.hook && t.hook.text, t.rule].concat(t.must_dos || [], [t.dont_be], t.questions || [], [t.supervisor_check]);
     return parts.join(' ').split(/\s+/).filter(Boolean).length;
   }
-  function renderTalkV2(t, anchor, isLatest) {
+  function renderTalkV2(t, anchor, isLatest, preview) {
     destroyPad();
     document.title = t.title + ' – Monaro';
     var mins = Math.max(1, Math.round(bodyWordCount(t) / 180));
@@ -291,7 +291,7 @@
     U().$('#main').innerHTML =
       '<article class="talk talk-fast">' +
       '<header class="card hero">' +
-        (isLatest ? '<p class="eyebrow">This week’s toolbox talk</p>' : '<p class="eyebrow archive-flag">From the archive</p>') +
+        (preview ? '<p class="eyebrow">Preview — not on the drivers’ list yet</p>' : isLatest ? '<p class="eyebrow">This week’s toolbox talk</p>' : '<p class="eyebrow archive-flag">From the archive</p>') +
         '<h1>' + U().esc(t.title) + '</h1>' +
         '<p class="when">' + U().esc(t.week_label) + ' · about ' + mins + ' min</p>' +
         '<div class="hero-actions no-print"><a class="btn" href="#/talk/' + encodeURIComponent(t.id) + '/signon">Sign on</a>' +
@@ -325,8 +325,8 @@
     else window.scrollTo(0, 0);
   }
 
-  function renderTalk(t, anchor, isLatest) {
-    return (t.schema_version === 2 ? renderTalkV2 : renderTalkLegacy)(t, anchor, isLatest);
+  function renderTalk(t, anchor, isLatest, preview) {
+    return (t.schema_version === 2 ? renderTalkV2 : renderTalkLegacy)(t, anchor, isLatest, preview);
   }
 
   function renderArchive(index) {

@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "id": "2026-12-07",
+  "title": "They're checking diaries. Don't drive tired this Christmas",
+  "date": "2026-12-07",
+  "week_label": "Week of Monday 7 December 2026",
+  "topic": "christmas-fatigue",
+  "hook": {
+    "text": "Operation Respite is on now. NHVR officers and police are checking work diaries and rest hours at the roadside through the Christmas rush. The NHVR recorded 5,835 fatigue offences last financial year, up 16 per cent. Last November and December, 40 people died in crashes involving a heavy vehicle.",
+    "source": "NHVR, 25 November 2026",
+    "url": "https://www.nhvr.gov.au/news/2026/11/25/nhvr-puts-safety-at-the-top-of-the-christmas-list-with-the-launch-of-major-operation",
+    "date": "2026-11-25"
+  },
+  "rule": "On a fatigue-regulated truck or semi (over 12 t), a work diary is required for 100 km-plus work, and you must carry it for 28 days. Hours are a cap, not a target. Tired or unfit? The law says stop, even inside your hours.",
+  "must_dos": [
+    "If you carry a work diary, fill it in from the start of the shift and have it with you.",
+    "Take every break. Don't skip rest to beat the Christmas traffic.",
+    "Tired, unwell or feeling pushed? Stop somewhere safe and call the depot."
+  ],
+  "dont_be": "The driver who leaves the diary in the office, or skips a break to squeeze in one more supermarket drop.",
+  "questions": [
+    "If they pulled you over today, would your diary or run sheet stand up?"
+  ],
+  "supervisor_check": "December rosters leave time for breaks and holiday traffic. No one is pushed to skip rest or drive tired.",
+  "follow_up_actions": [
+    {
+      "action": "Confirm which runs are 100 km or more from base, and that those drivers have a current work diary and know how to fill it in.",
+      "owner": "Mick Johnson / General Manager",
+      "due": "Friday 11 December 2026"
+    },
+    {
+      "action": "Check December rosters for realistic run times with holiday traffic and rest.",
+      "owner": "Mick Johnson / General Manager",
+      "due": "Friday 11 December 2026"
+    }
+  ],
+  "sources_reviewed": [
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "NHVR puts safety at the top of the Christmas list with the launch of major operation",
+      "url": "https://www.nhvr.gov.au/news/2026/11/25/nhvr-puts-safety-at-the-top-of-the-christmas-list-with-the-launch-of-major-operation",
+      "date": "2026-11-25",
+      "accessed": "2026-12-02",
+      "note": "Hook. Operation Respite: NHVR SCOs and police at high-risk roadside locations through the Christmas rush; diary and work-and-rest checks; police targeting speeding and drink and drug driving. 5,835 fatigue offences FY26 vs 5,039 FY25 (16 per cent rise); 40 deaths in heavy vehicle crashes in November and December last year."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Record keeping requirements",
+      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/fatigue-management/record-keeping-requirements",
+      "date": "undated",
+      "accessed": "2026-12-02",
+      "note": "Carry a work diary for 100+ km work under standard hours, or if you did so in the last 28 days, or under BFM, AFM, ACA-Fatigue or exemption hours. Fatigue-regulated vehicle: GVM over 12 t, or a combination over 12 t. Local (within 100 km) drivers still need a local area record and must keep to work and rest limits."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Work diary",
+      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/fatigue-management/work-diary",
+      "date": "undated",
+      "accessed": "2026-12-02",
+      "note": "When a work diary must be used: standard hours more than 100 km from base; or BFM, AFM, ACH or exemption hours at any distance."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Unfit to Drive",
+      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/human-factors/unfit-to-drive",
+      "date": "undated",
+      "accessed": "2026-12-02",
+      "note": "Duty not to drive a heavy vehicle over 4.5 t while impaired by fatigue or unfit (HVNL from 1 August 2026). Stop at the first safe opportunity and tell your employer. Hours compliance does not mean you are fit to drive."
+    }
+  ]
+}
