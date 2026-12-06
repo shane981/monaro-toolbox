@@ -1,9 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T23:01:42.311Z",
-  "latest": "2026-11-30",
-  "count": 9,
+  "generated_at": "2026-12-06T19:08:29.139Z",
+  "latest": "2026-12-07",
+  "count": 10,
   "talks": [
+    {
+      "id": "2026-12-07",
+      "title": "They're checking diaries. Don't drive tired this Christmas",
+      "date": "2026-12-07",
+      "week_label": "Week of Monday 7 December 2026",
+      "file": "2026-12-07.json"
+    },
     {
       "id": "2026-11-30",
       "title": "Hot summer ahead: drink before you're thirsty",

@@ -1847,6 +1847,15 @@
             "title": "Using a PBS combination on the road",
             "url": "https://www.nhvr.gov.au/road-access/performance-based-standards/manage-a-pbs-vehicle-approval/pbs-va-explained-using-a-pbs-combination-on-the-road"
           }
+        },
+        {
+          "kind": "ask",
+          "text": "Whether a new truck or trailer is going into PBS. From 18 January 2027, vehicles entering PBS for the first time must meet the revised braking standard (DSUB): ABS on the hauling unit, trailer EBS with roll stability, no load proportioning valves, and a way to show the brakes are powered and fault-free. Vehicles on a PBS approval issued before then are grandfathered.",
+          "source": {
+            "name": "NHVR",
+            "title": "Revised Directional Stability Under Braking (DSUB) standard in the PBS scheme (3 December 2026)",
+            "url": "https://www.nhvr.gov.au/news/2026/12/03/revised-directional-stability-under-braking-dsub-standard-in-the-pbs-scheme"
+          }
         }
       ],
       "source": {
@@ -1864,6 +1873,11 @@
           "name": "NHVR",
           "title": "General access vehicle",
           "url": "https://www.nhvr.gov.au/road-access/mass-and-dimension/general-access-vehicle"
+        },
+        {
+          "name": "NHVR",
+          "title": "Revised Directional Stability Under Braking (DSUB) standard in the PBS scheme (3 December 2026)",
+          "url": "https://www.nhvr.gov.au/news/2026/12/03/revised-directional-stability-under-braking-dsub-standard-in-the-pbs-scheme"
         }
       ]
     },
