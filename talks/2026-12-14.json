@@ -1,0 +1,64 @@
+{
+  "schema_version": 2,
+  "id": "2026-12-14",
+  "title": "$115,000 fine after a load hit the road. Bar every pallet, every drop",
+  "date": "2026-12-14",
+  "week_label": "Week of Monday 14 December 2026",
+  "topic": "unsecured-load-court-fine",
+  "prepared_by": "Monaro Milk safety (weekly toolbox talk)",
+  "hook": {
+    "text": "About 13 gas cylinders, 45 kg each, fell off a truck at Durdidwarrah in Victoria. A car behind only just missed them and the road was shut for five hours. On 23 November 2026 the transport company was convicted and fined $115,000 for breaching its primary duty.",
+    "source": "NHVR, 1 December 2026",
+    "url": "https://www.nhvr.gov.au/news/2026/12/01/nhvr-court-outcome-highlights-serious-risks-of-unsafe-load-restraint",
+    "date": "2026-12-01"
+  },
+  "rule": "The load must not shift, fall or make the truck unstable. The NHVR says loads must be secured and checked before the trip starts. Wrap holds a pallet together. It does not hold it in the truck.",
+  "must_dos": [
+    "Knock back any pallet that's leaning, torn or has cracked crates.",
+    "Lock a load bar hard against the last row before the doors shut.",
+    "Short a bar or strap? Tell the yard before you roll, not after."
+  ],
+  "dont_be": "The driver who opens the doors and a pallet of milk comes out on top of them because it was only a short run.",
+  "questions": [
+    "Brake hard on the Monaro Highway right now. What stops your last pallet?"
+  ],
+  "supervisor_check": "Before departure, open the doors on two trucks: last row barred, no leaning stacks, no torn wrap.",
+  "sources_reviewed": [
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "NHVR court outcome highlights serious risks of unsafe load restraint",
+      "url": "https://www.nhvr.gov.au/news/2026/12/01/nhvr-court-outcome-highlights-serious-risks-of-unsafe-load-restraint",
+      "date": "2026-12-01",
+      "accessed": "2026-12-14",
+      "note": "Hook. May 2025: about 13 gas cylinders (45 kg each) fell from a heavy vehicle at Durdidwarrah, Vic; car narrowly missed them; road shut five hours. Company pleaded guilty, Geelong Magistrates Court, 23 Nov 2026, HVNL s26G (primary duty); fined $115,000 plus costs. NHVR: loads secured and checked before the journey."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Loading requirements",
+      "url": "https://www.nhvr.gov.au/road-access/loading/loading-requirements",
+      "date": "undated",
+      "accessed": "2026-12-14",
+      "note": "Load placed so the vehicle is not unsafe or unstable, not likely to fall or be dislodged, with an appropriate restraint system. Loads crashing into the cab under emergency braking and rollover from load shift listed as harms. Sufficient serviceable, rated restraint equipment must be available."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Loading performance standards",
+      "url": "https://www.nhvr.gov.au/road-access/loading/loading-performance-standards",
+      "date": "undated",
+      "accessed": "2026-12-14",
+      "note": "Schedule 7 MDL: restraint must withstand 0.8 g forwards, 0.5 g sideways and rearwards, 0.2 g upwards if relying on friction."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Load Restraint Guide",
+      "url": "https://www.nhvr.gov.au/road-access/loading/load-restraint-guide",
+      "date": "undated",
+      "accessed": "2026-12-14",
+      "note": "Load Restraint Guide 2025 is guidance only, not a legal document; changes are minor and the 2018 version remains current and valid."
+    }
+  ]
+}

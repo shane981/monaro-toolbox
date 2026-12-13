@@ -1,9 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:08:29.139Z",
-  "latest": "2026-12-07",
-  "count": 10,
+  "generated_at": "2026-12-13T19:07:07.634Z",
+  "latest": "2026-12-14",
+  "count": 11,
   "talks": [
+    {
+      "id": "2026-12-14",
+      "title": "$115,000 fine after a load hit the road. Bar every pallet, every drop",
+      "date": "2026-12-14",
+      "week_label": "Week of Monday 14 December 2026",
+      "file": "2026-12-14.json"
+    },
     {
       "id": "2026-12-07",
       "title": "They're checking diaries. Don't drive tired this Christmas",
