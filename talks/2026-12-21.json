@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "id": "2026-12-21",
+  "title": "Double demerits from Thursday. Phone down, belt on",
+  "date": "2026-12-21",
+  "week_label": "Week of Monday 21 December 2026",
+  "topic": "phones-seatbelts-double-demerits",
+  "prepared_by": "Monaro Milk safety (weekly toolbox talk)",
+  "hook": {
+    "text": "NSW double demerits run from Thursday 24 December 2026 to Sunday 3 January 2027. Illegal phone use costs $434 and 5 points, 10 in double demerits. Phone detection cameras also catch drivers without a seatbelt, day and night.",
+    "source": "Transport for NSW",
+    "url": "https://www.transport.nsw.gov.au/roadsafety/topics-tips/demerit-points",
+    "date": "2026-12"
+  },
+  "rule": "Full licence: hands-free or a fixed cradle only, for calls, audio, navigation or dispatch. Never hold the phone, even stopped in traffic. Seatbelt on, done up properly, every trip.",
+  "must_dos": [
+    "Mount the phone in its cradle before you start the engine.",
+    "Depot calls or texts? Pull over somewhere safe and legal first.",
+    "Click the belt on before you move, even for the next drop."
+  ],
+  "dont_be": "The driver who grabs the phone at the lights to read a delivery change, and meets a phone detection camera.",
+  "questions": [
+    "Is your cradle fixed to the truck where you can see it without looking down?"
+  ],
+  "supervisor_check": "Check every cab this week: working phone cradle, working seatbelt, no phones loose on the dash.",
+  "sources_reviewed": [
+    {
+      "name": "Transport for NSW",
+      "type": "government",
+      "title": "Demerit points",
+      "url": "https://www.transport.nsw.gov.au/roadsafety/topics-tips/demerit-points",
+      "date": "undated",
+      "accessed": "2026-12-21",
+      "note": "Hook. Christmas double demerits 24 December 2026 to 3 January 2027. Double points for speeding, illegal mobile phone use, not wearing or incorrectly wearing a seatbelt. Double the points, not double the fine."
+    },
+    {
+      "name": "Transport for NSW",
+      "type": "government",
+      "title": "Mobile phones",
+      "url": "https://www.transport.nsw.gov.au/roadsafety/topics-tips/mobile-phones",
+      "date": "undated",
+      "accessed": "2026-12-21",
+      "note": "Illegal mobile phone use: $434 fine ($577 in a school zone), 5 demerit points, 10 during double demerits. Illegal to hold and use a phone while stopped at lights or in traffic. Cradle must be fixed to the vehicle. Phone detection cameras operate anywhere, anytime; also enforce seatbelts since 1 July 2024."
+    },
+    {
+      "name": "NSW Government",
+      "type": "government",
+      "title": "Mobile phones, digital screens and GPS",
+      "url": "https://www.nsw.gov.au/driving-boating-and-transport/roads-safety-and-rules/safe-driving/mobiles-screens-and-gps",
+      "date": "undated",
+      "accessed": "2026-12-21",
+      "note": "Full licence holders: hands-free only for calls and audio; in a fixed holder only for calls, audio and driver's aids such as navigation or dispatch systems. No texting, video calls or social media. Must not hold the phone or rest it on the body. Any use allowed only when parked out of the line of traffic."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Regulatory Advice – Driver distraction",
+      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/chain-of-responsibility/regulatory-advice/driver-distraction",
+      "date": "2022-08-12",
+      "accessed": "2026-12-21",
+      "note": "Driver distraction is described as the second most common cause of heavy vehicle crashes, behind fatigue; mobile phones and handheld devices are one of the most significant causes. Drivers are subject to state and territory distraction laws."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "NHVR puts safety at the top of the Christmas list with the launch of major operation",
+      "url": "https://www.nhvr.gov.au/news/2026/11/25/nhvr-puts-safety-at-the-top-of-the-christmas-list-with-the-launch-of-major-operation",
+      "date": "2026-11-25",
+      "accessed": "2026-12-21",
+      "note": "Context only: Operation Respite, police targeting speeding and drink and drug driving alongside NHVR diary checks over the Christmas rush. Not used as the hook."
+    }
+  ]
+}
