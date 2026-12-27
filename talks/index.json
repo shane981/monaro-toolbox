@@ -1,9 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:04:13.675Z",
-  "latest": "2026-12-21",
-  "count": 12,
+  "generated_at": "2026-12-27T19:06:48.810Z",
+  "latest": "2026-12-28",
+  "count": 13,
   "talks": [
+    {
+      "id": "2026-12-28",
+      "title": "New Year's drinks stay in your system. Don't start over 0.02",
+      "date": "2026-12-28",
+      "week_label": "Week of Monday 28 December 2026",
+      "file": "2026-12-28.json"
+    },
     {
       "id": "2026-12-21",
       "title": "Double demerits from Thursday. Phone down, belt on",

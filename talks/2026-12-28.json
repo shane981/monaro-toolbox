@@ -1,0 +1,83 @@
+{
+  "schema_version": 2,
+  "id": "2026-12-28",
+  "title": "New Year's drinks stay in your system. Don't start over 0.02",
+  "date": "2026-12-28",
+  "week_label": "Week of Monday 28 December 2026",
+  "topic": "residual-alcohol-morning-after",
+  "prepared_by": "Monaro Milk safety (weekly toolbox talk)",
+  "hook": {
+    "text": "Operation Northmore, a crackdown on heavy vehicles at Boggabilla, ran 2,728 roadside breath tests from 26 to 29 November 2026. Six came back as alleged positive alcohol readings, and 27 of 334 drug tests were alleged positive.",
+    "source": "NSW Police Force, 1 Dec 2026",
+    "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMDEwLmh0bWwmYWxsPTE%3D",
+    "date": "2026-12-01"
+  },
+  "rule": "In NSW a truck over 13.9 tonnes GVM, or a combination over 13.9 tonnes GCM, must be under 0.02. After a big night, alcohol can still be in your system for much of the next day. Feeling fine is not a reading.",
+  "must_dos": [
+    "Drinking tonight? Stop early enough that nothing is left for your next start.",
+    "Hungover, foggy or unsure of your reading? Leave the truck and tell your supervisor.",
+    "Never guess your BAC from the number of drinks or hours of sleep."
+  ],
+  "dont_be": "The driver who finishes the New Year's drinks late, feels okay at dawn, and blows over 0.02 at the first breath test.",
+  "questions": [
+    "If you drank last night, how do you know you are under 0.02 before an early start?",
+    "Who do you call if you are not sure you are fit to drive?"
+  ],
+  "supervisor_check": "Before early starts after New Year's Eve, ask rostered drivers if they are clear of alcohol, and stand down anyone who is unsure.",
+  "sources_reviewed": [
+    {
+      "name": "NSW Police Force",
+      "type": "government",
+      "title": "29 charges laid as police target heavy vehicles in state's north - Operation Northmore",
+      "url": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwMDEwLmh0bWwmYWxsPTE%3D",
+      "date": "2026-12-01",
+      "accessed": "2026-12-28",
+      "note": "Hook. Operation Northmore at Boggabilla, Thursday 26 to Sunday 29 November 2026, targeting heavy vehicles. 2,728 roadside breath tests, six alleged positive readings; 334 roadside drug tests, 27 alleged positive detections. The release does not say the positive readings were all heavy vehicle drivers."
+    },
+    {
+      "name": "Transport for NSW",
+      "type": "government",
+      "title": "Alcohol & driving",
+      "url": "https://www.transport.nsw.gov.au/roadsafety/topics-tips/alcohol",
+      "date": "undated",
+      "accessed": "2026-12-28",
+      "note": "Under 0.02 applies to drivers of vehicles of GVM greater than 13.9 tonnes. After a big night out you may still have alcohol in your system for much of the next day. BAC may continue to increase for up to two hours after you stop drinking. Counting drinks to guess BAC is difficult and inaccurate."
+    },
+    {
+      "name": "NSW Government",
+      "type": "government",
+      "title": "Alcohol limits, drugs and medicines",
+      "url": "https://www.nsw.gov.au/driving-boating-and-transport/roads-safety-and-rules/safe-driving/alcohol-and-drugs",
+      "date": "undated",
+      "accessed": "2026-12-28",
+      "note": "Under 0.02 for heavy vehicles with GVM over 13.9 tonnes and vehicle and trailer combinations with GCM over 13.9 tonnes. Impossible to estimate your own BAC. The only way to be sure you are under the limit is not to drink alcohol at all."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Unfit to drive",
+      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/human-factors/unfit-to-drive",
+      "date": "undated",
+      "accessed": "2026-12-28",
+      "note": "Unfit includes the effects of alcohol and other drugs. What you do between shifts can affect the next shift. If unfit, tell your employer and do not commence or continue driving."
+    },
+    {
+      "name": "NHVR",
+      "type": "regulator",
+      "title": "Regulatory Advice – Managing the risks of employees impaired by alcohol and other drugs",
+      "url": "https://www.nhvr.gov.au/safety-accreditation-compliance/chain-of-responsibility/regulatory-advice/managing-the-risks-of-employees-impaired-by-alcohol-and-other-drugs",
+      "date": "2022-03-29",
+      "accessed": "2026-12-28",
+      "note": "Impairment from alcohol and other drugs, including medication, can affect safe work. Fitness for duty is fundamental. Guidance is for operators and other CoR parties."
+    },
+    {
+      "name": "SafeWork NSW",
+      "type": "regulator",
+      "title": "Alcohol and other drugs",
+      "url": "https://www.safework.nsw.gov.au/hazards-a-z/alcohol-and-other-drugs",
+      "date": "undated",
+      "accessed": "2026-12-28",
+      "note": "Impairment applies whether alcohol or drugs are taken outside work or at work. Alcohol and drugs can impair judgement and coordination, especially for high-risk work such as operating plant."
+    }
+  ]
+}
